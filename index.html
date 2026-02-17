@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ธรรมชาติ OOP</title>
+    
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1> เสียงธรรมชาติ OOP</h1>
+        
+        <label>เลือกบรรยากาศ:</label>
+        <select id="natural_selector">
+            <option value="wind">สายลม (wind)</option>
+            <option value="water">น้ำไหล (water)</option>
+            <option value="wave">คลื่นทะเล (wave)</option>
+            <option value="rain">ฝนตก (rain)</option>
+        </select>
+        <br>
+
+        <button id="btn_sound">🔊 ฟังเสียงธรรมชาติ</button>
+
+        <div id="output_display"></div>
+        
+    </div>
+
+    <script type="py" src="./Natural.py"></script>
+
+</body>
+</html>  
